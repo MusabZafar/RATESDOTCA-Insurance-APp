@@ -10,45 +10,92 @@ const Header = () => {
   const navItems = [
     {
       name: 'Car Insurance',
-      dropdownItems: ['Car Insurance', 'Ontario Car Insurance', 'Alberta Car Insurance', 'Quebec Car Insurance', 'Bundle Home & Car Insurance'],
-      image: { src: '/path-to-ratesbot-image.png', alt: 'Ratesbot', text: 'Automated car insurance shopping' }
+      dropdownItems: [
+        { label: 'Car Insurance', href: '/pages/CarInsurancePage' },
+        { label: 'Ontario Car Insurance', href: '/ontario-car-insurance' },
+        { label: 'Alberta Car Insurance', href: '/alberta-car-insurance' },
+        { label: 'Quebec Car Insurance', href: '/quebec-car-insurance' },
+        { label: 'Bundle Home & Car Insurance', href: '/bundle-home-car-insurance' }
+      ],
+      image: { src: '/cartoonlogo.png', alt: 'Ratesbot', text: 'Automated car insurance shopping' },
+      href: '/CarInsuranceComponents'
     },
     {
       name: 'Home Insurance',
-      dropdownItems: ['Home Insurance', 'Alberta Home Insurance', 'Condo Insurance', 'Tenant Insurance', 'Ontario Home Insurance', 'BC Home Insurance', 'Contents Insurance'],
+      dropdownItems: [
+        { label: 'Home Insurance', href: '/home-insurance' },
+        { label: 'Alberta Home Insurance', href: '/alberta-home-insurance' },
+        { label: 'Condo Insurance', href: '/condo-insurance' },
+        { label: 'Tenant Insurance', href: '/tenant-insurance' },
+        { label: 'Ontario Home Insurance', href: '/ontario-home-insurance' },
+        { label: 'BC Home Insurance', href: '/bc-home-insurance' },
+        { label: 'Contents Insurance', href: '/contents-insurance' }
+      ],
     },
     {
       name: 'Travel Insurance',
-      dropdownItems: ['Travel Insurance', 'Visitors to Canada', 'International Students Travel Insurance', 'Super Visa', 'Snowbird Insurance'],
+      dropdownItems: [
+        { label: 'Travel Insurance', href: '/travel-insurance' },
+        { label: 'Visitors to Canada', href: '/visitors-to-canada' },
+        { label: 'International Students Travel Insurance', href: '/international-students-travel-insurance' },
+        { label: 'Super Visa', href: '/super-visa' },
+        { label: 'Snowbird Insurance', href: '/snowbird-insurance' }
+      ],
     },
     {
       name: 'Mortgage Rates',
-      dropdownItems: ['Best Mortgage Rates', 'Alberta Mortgage Rates', 'Ontario Mortgage Rates', 'British Columbia Mortgage Rates'],
+      dropdownItems: [
+        { label: 'Best Mortgage Rates', href: '/best-mortgage-rates' },
+        { label: 'Alberta Mortgage Rates', href: '/alberta-mortgage-rates' },
+        { label: 'Ontario Mortgage Rates', href: '/ontario-mortgage-rates' },
+        { label: 'British Columbia Mortgage Rates', href: '/british-columbia-mortgage-rates' }
+      ],
     },
-    
     {
       name: 'More Options',
       dropdownItems: [
-        'BANKING', 'Bank Accounts', 'Chequing Accounts', 'Savings Accounts', 'TFSAs', 'Special Offers',
-        'INVESTING', 'GICs', 'RRSPs',
-        'COMMERCIAL INSURANCE', 'Commercial Auto', 'Commercial Property',
-        'LIFE INSURANCE', 'Life Insurance',
-        'OTHER PRODUCTS', 'Motorcycle Insurance'
+        { label: 'BANKING', href: '/banking' },
+        { label: 'Bank Accounts', href: '/bank-accounts' },
+        { label: 'Chequing Accounts', href: '/chequing-accounts' },
+        { label: 'Savings Accounts', href: '/savings-accounts' },
+        { label: 'TFSAs', href: '/tfsas' },
+        { label: 'Special Offers', href: '/special-offers' },
+        { label: 'INVESTING', href: '/investing' },
+        { label: 'GICs', href: '/gics' },
+        { label: 'RRSPs', href: '/rrsps' },
+        { label: 'COMMERCIAL INSURANCE', href: '/commercial-insurance' },
+        { label: 'Commercial Auto', href: '/commercial-auto' },
+        { label: 'Commercial Property', href: '/commercial-property' },
+        { label: 'LIFE INSURANCE', href: '/life-insurance' },
+        { label: 'Life Insurance', href: '/life-insurance' },
+        { label: 'OTHER PRODUCTS', href: '/other-products' },
+        { label: 'Motorcycle Insurance', href: '/motorcycle-insurance' }
       ],
     },
     {
       name: 'Resources',
       dropdownItems: [
-        'CAR INSURANCE RESOURCES', 'Rates by Location', 'Insurance Guides', 'Insurance Calculator', 'Ontario Rate Tracker', 'Alberta Rate Tracker',
-        'HOME INSURANCE RESOURCES', 'Rates by Location', 'Home Insurance Guides',
-        'MORTGAGE RESOURCES', 'Mortgage Calculators', 'Mortgage Guides', 'Mortgage Report 2024',
-        'CREDIT CARD RESOURCES', 'Credit Card Guides'
+        { label: 'CAR INSURANCE RESOURCES', href: '/car-insurance-resources' },
+        { label: 'Rates by Location', href: '/rates-by-location' },
+        { label: 'Insurance Guides', href: '/insurance-guides' },
+        { label: 'Insurance Calculator', href: '/insurance-calculator' },
+        { label: 'Ontario Rate Tracker', href: '/ontario-rate-tracker' },
+        { label: 'Alberta Rate Tracker', href: '/alberta-rate-tracker' },
+        { label: 'HOME INSURANCE RESOURCES', href: '/home-insurance-resources' },
+        { label: 'Rates by Location', href: '/home-insurance-rates-by-location' },
+        { label: 'Home Insurance Guides', href: '/home-insurance-guides' },
+        { label: 'MORTGAGE RESOURCES', href: '/mortgage-resources' },
+        { label: 'Mortgage Calculators', href: '/mortgage-calculators' },
+        { label: 'Mortgage Guides', href: '/mortgage-guides' },
+        { label: 'Mortgage Report 2024', href: '/mortgage-report-2024' },
+        { label: 'CREDIT CARD RESOURCES', href: '/credit-card-resources' },
+        { label: 'Credit Card Guides', href: '/credit-card-guides' }
       ],
     },
   ];
 
   return (
-    <header className="bg-white border-b border-gray-200 p-3">
+    <header className="bg-white border-b border-gray-200 p-3 z-20">
       <div className="container mx-auto px-4">
         <div className="flex items-center justify-between h-16">
           <div className="flex items-center">
@@ -71,30 +118,18 @@ const Header = () => {
                   <div className="absolute z-10 left-0 mt-2 w-full min-w-max bg-white border border-gray-200 rounded-md shadow-lg">
                     <div className="grid grid-cols-3 gap-4 p-4">
                       {item.dropdownItems.map((dropdownItem, dropdownIndex) => (
-                        <Link key={dropdownIndex} href="#" className="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">
-                          {dropdownItem}
+                        <Link key={dropdownIndex} href={dropdownItem.href} className="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">
+                          {dropdownItem.label}
                         </Link>
                       ))}
                     </div>
                     {item.image && (
                       <div className="mt-4 p-4 border-t border-gray-200 flex items-center">
-                        <Image src={item.image.src} alt={item.image.alt} width={50} height={50} />
+                        <Image src={item.image.src} alt={item.image.alt} width={70} height={70} />
                         <div className="ml-3">
                           <p className="font-bold">{item.image.alt}</p>
                           <p className="text-sm text-gray-500">{item.image.text}</p>
                         </div>
-                      </div>
-                    )}
-                    {item.extra && (
-                      <div className="mt-4 p-4 border-t border-gray-200">
-                        <div className="flex space-x-2">
-                          {item.extra.map((option, optionIndex) => (
-                            <button key={optionIndex} className="px-3 py-1 text-sm bg-gray-200 rounded-full hover:bg-gray-300">
-                              {option.name}
-                            </button>
-                          ))}
-                        </div>
-                        <button className="mt-4 w-full bg-black text-white py-2 rounded">See My Cards</button>
                       </div>
                     )}
                   </div>
@@ -135,8 +170,8 @@ const Header = () => {
                 {activeDropdown === index && (
                   <div className="pl-4 mt-2 space-y-2">
                     {item.dropdownItems.map((dropdownItem, dropdownIndex) => (
-                      <Link key={dropdownIndex} href="#" className="block px-3 py-2 rounded-md text-base font-medium text-gray-500 hover:text-gray-900 hover:bg-gray-50">
-                        {dropdownItem}
+                      <Link key={dropdownIndex} href={dropdownItem.href} className="block px-3 py-2 rounded-md text-base font-medium text-gray-500 hover:text-gray-900 hover:bg-gray-50">
+                        {dropdownItem.label}
                       </Link>
                     ))}
                     {item.image && (
@@ -146,18 +181,6 @@ const Header = () => {
                           <p className="font-bold">{item.image.alt}</p>
                           <p className="text-sm text-gray-500">{item.image.text}</p>
                         </div>
-                      </div>
-                    )}
-                    {item.extra && (
-                      <div className="mt-4">
-                        <div className="flex flex-wrap gap-2">
-                          {item.extra.map((option, optionIndex) => (
-                            <button key={optionIndex} className="px-3 py-1 text-sm bg-gray-200 rounded-full hover:bg-gray-300">
-                              {option.name}
-                            </button>
-                          ))}
-                        </div>
-                        <button className="mt-4 w-full bg-black text-white py-2 rounded">See My Cards</button>
                       </div>
                     )}
                   </div>
