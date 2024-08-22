@@ -2,7 +2,7 @@ import React from 'react';
 
 const BetterRateSection = () => {
   return (
-    <section className="flex flex-col lg:flex-row mt-8 mb-8 w-full h-auto bg-gradient-to-r from-[#CE0F69] to-[#DF3226] p-10 items-center justify-between">
+    <section className="flex flex-col lg:flex-row mt-8 mb-8 w-full h-auto bg-[#FF0000] p-10 items-center justify-between">
       
       {/* Left side content */}
       <div className="lg:w-1/2 bg-white p-8 rounded-lg shadow-lg mb-8 lg:mb-0 lg:mr-8">

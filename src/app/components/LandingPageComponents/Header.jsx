@@ -12,10 +12,10 @@ const Header = () => {
       name: 'Car Insurance',
       dropdownItems: [
         { label: 'Car Insurance', href: '/pages/CarInsurancePage' },
-        { label: 'Ontario Car Insurance', href: '/ontario-car-insurance' },
-        { label: 'Alberta Car Insurance', href: '/alberta-car-insurance' },
-        { label: 'Quebec Car Insurance', href: '/quebec-car-insurance' },
-        { label: 'Bundle Home & Car Insurance', href: '/bundle-home-car-insurance' }
+        { label: 'Ontario Car Insurance', href: '/pages/OntarioCarInsurance' },
+        { label: 'Alberta Car Insurance', href: '/pages/AlbertaCarInsurance' },
+        { label: 'Quebec Car Insurance', href: '/pages/QuebecCarInsurance' },
+        { label: 'Bundle Home & Car Insurance', href: '/pages/HomeAndCarInsurance' }
       ],
       image: { src: '/cartoonlogo.png', alt: 'Ratesbot', text: 'Automated car insurance shopping' },
       href: '/CarInsuranceComponents'

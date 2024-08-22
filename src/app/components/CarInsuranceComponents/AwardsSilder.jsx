@@ -106,7 +106,7 @@ const AwardsSlider = () => {
       
     </section>
 
-<section className="py-8 bg-white">
+<section className="md:py-8 bg-white">
   <div className="container mx-auto px-4">
     <h3 className="text-lg font-bold text-gray-800 mb-4">How we got this ranking</h3>
     <p className="text-sm text-gray-600 mb-4">

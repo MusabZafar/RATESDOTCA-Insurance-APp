@@ -17,9 +17,9 @@ const LandingPage = () => {
         <Header/>
 
         {/* Section 1 starts from here */}
-        <section className='relative w-full h-auto '>
+        <section className='relative w-full h-auto bg-[#FF0000]'>
             {/* SVG Background */}
-            <div className='absolute inset-0'>
+            {/* <div className='absolute inset-0'>
                 <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 1440 476" className='w-full h-auto'>
                     <g clipPath="url(#a)">
                         <circle cx="720" cy="-2024" r="2500" fill="url(#b)" transform="rotate(-180 720 -2024)" />
@@ -34,7 +34,7 @@ const LandingPage = () => {
                         </clipPath>
                     </defs>
                 </svg>
-            </div>
+            </div> */}
 
             {/* Content on top of SVG */}
             <div className='relative flex flex-col items-center justify-center z-10 text-center text-white p-10'>
@@ -76,7 +76,7 @@ const LandingPage = () => {
         </section>
 
         {/* Additional content below SVG */}
-        <section className='w-full py-10 bg-white mt-28'>
+        <section className='w-full py-10   bg-[#FF0000]'>
             <div className='text-center'>
                 <p className='text-3xl mb-6 font-semibold'>RATESDOTCA helps you compare rates from more providers than </p>
                 <span className='relative bottom-4 text-3xl  font-semibold mt-3'>anyone else</span>
@@ -96,7 +96,7 @@ const LandingPage = () => {
                 Full list of providers
             </button>
         </section>
-        <section className='relative w-full h-auto bg-gradient-to-b from-[#CE0F69] to-[#DF3226] p-10'>
+        <section className='relative w-full h-auto bg-[#FF0000] p-10'>
             
             <div className='flex flex-col lg:flex-row justify-between items-center lg:items-start max-w-7xl mx-auto'>
                 {/* Text Content */}

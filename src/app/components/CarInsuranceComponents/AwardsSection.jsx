@@ -2,7 +2,7 @@ import React from 'react';
 
 const AwardsSectionSlider = () => {
   return (
-    <section className="py-10 bg-white px-6   border 500 shadow-lg  my-10">
+    <section className="py-10 bg-white px-6     my-10">
       <div className="container mx-auto px-4 shadow-2xl ">
         <h2 className="text-2xl md:text-3xl font-bold text-gray-800 mb-4">
           RATESDOTCA's Best Home and Auto Insurance Awards

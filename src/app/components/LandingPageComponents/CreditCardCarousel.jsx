@@ -44,7 +44,7 @@ const CreditCardCarousel = () => {
   };
 
   return (
-    <section className="w-full h-auto bg-gradient-to-r from-[#CE0F69] to-[#DF3226] p-10">
+    <section className="w-full h-auto bg-[#FF0000] p-10">
       <div className="bg-white p-8 rounded-lg shadow-lg max-w-7xl mx-auto">
         <h2 className="text-3xl font-bold text-gray-800 mb-4 text-center">Best Credit Cards in Canada for 2024</h2>
         <p className="text-center text-gray-600 mb-8">

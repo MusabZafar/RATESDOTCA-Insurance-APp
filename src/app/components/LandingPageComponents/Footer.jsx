@@ -80,7 +80,7 @@ const Footer = () => {
       </div>
 
       {/* Footer Bottom */}
-      <div className="bg-gradient-to-r from-pink-600 to-red-600 py-4 mt-8">
+      <div className="bg-[#FF0000] py-4 mt-8">
         <div className="text-center text-white text-sm">
           <p>© 2024 RATESDOTCA | a RATESDOTCA Group Ltd. company. All Rights Reserved.</p>
           <div className="flex justify-center space-x-4 mt-2">

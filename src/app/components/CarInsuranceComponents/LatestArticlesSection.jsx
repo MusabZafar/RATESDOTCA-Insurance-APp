@@ -38,7 +38,7 @@ const articles = [
 
 const LatestArticlesSection = () => {
   return (
-    <div className="min-h-screen bg-gray-100 py-12 -mb-7">
+    <div className=" bg-gray-100 py-12 ">
       <div className="max-w-7xl mx-auto px-4 lg:px-8">
         <h2 className="text-2xl md:text-3xl font-bold text-center mb-8">
           Latest auto insurance articles

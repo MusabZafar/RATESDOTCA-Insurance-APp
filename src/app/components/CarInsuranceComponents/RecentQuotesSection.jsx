@@ -2,11 +2,11 @@ import React from 'react';
 
 const RecentQuotesSection = () => {
   return (
-    <section className="py-10 bg-white mb-10">
+    <section className="py-10 bg-white mb-10 ">
       <div className="container mx-auto px-4">
         <h2 className="text-2xl md:text-3xl font-bold text-gray-800 text-center mb-8">Recent car insurance quotes in Canada</h2>
 
-        <div className="bg-gradient-to-r from-red-500 to-pink-500 text-white p-6 rounded-lg flex flex-col md:flex-row justify-between items-center shadow-lg">
+        <div className="bg-[#FF0000] text-white p-6 rounded-lg flex flex-col md:flex-row justify-between items-center shadow-lg">
           <div className="flex-1 mb-6 md:mb-0">
             <h3 className="text-lg font-semibold mb-2">Recent Auto Insurance Quote from ETOBICOKE, ONTARIO</h3>
             <p className="text-sm mb-1">Male, Age 21</p>
