@@ -1,4 +1,3 @@
-
 import AwardsSection from '@/app/components/CarInsuranceComponents/AwardsSection'
 import AwardsSlider from '@/app/components/CarInsuranceComponents/AwardsSilder'
 import CarFAQItem from '@/app/components/CarInsuranceComponents/CarFAQItem'
@@ -27,27 +26,21 @@ const page = () => {
   return (
     <div className="flex flex-col justify-center">
       <Header />
-    {/* Section 1 starts from here */}
-    <section className="relative w-full h-auto ">
-        {/* Content on top of SVG */}
-        <div className="relative flex flex-col items-center justify-center z-0 text-center text-white p-10 bg-[#FF0000]">
+      {/* Section 1 starts from here */}
+      <section className="relative w-full h-screen bg-fixed bg-center bg-cover" style={{ backgroundImage: "url('/carrepair.jpg')" }}>
+        {/* Content on top of the background image */}
+        <div className="relative flex flex-col items-center justify-center z-0 text-center text-white p-10  top-60">
           {/* Icons and labels */}
           <div className="flex  flex-wrap sm:text-black md:text-white">
-            <div className="flex flex-col items-center">
-              <img
-                src="/car.webp"
-                alt="Car Insurance"
-                className="w-32 h-2w-32 mb-2"
-              />
-            </div>
+          
           </div>
-          <h1 className="text-5xl font-bold mb-4">Compare Canadian
-             <span className="text-black"> Car Insurance </span>
-             Quotes
+          <h1 className="text-6xl font-bold mb-4">Compare Canadian
+             <span className="text-[#eab308]"> Car Insurance </span>
+             Quotes Online
           </h1>
-          <p className="text-5xl mb-4 font-bold">
+          {/* <p className="text-5xl mb-4 font-bold">
           Online
-          </p>
+          </p> */}
           <p className="text-2xl mb-4">Drivers save $882* on average on car insurance with RATESDOTCA.</p>
           {/* Postal Code Input and Button */}
           <div className="flex flex-col items-center mt-4">
@@ -56,17 +49,17 @@ const page = () => {
               placeholder="Postal Code"
               className="px-4 py-2 rounded-lg mb-4"
             />
-            <button className="bg-gradient-to-r from-pink-600 to-red-600 text-white font-bold py-2 px-6 rounded-lg shadow-md">
+            <button className="bg-[#eab308] text-white font-bold py-2 px-6 rounded-lg shadow-md">
               Get My Quote
             </button>
           </div>
         </div>
       </section>
 
-      {/* Additional content below SVG */}
-      <section className="w-full py-10  bg-[#FF0000]">
+      {/* Additional content below the image */}
+      <section className="w-full py-10 ">
         <div className="text-center mb-24">
-          <p className="text-3xl mb-6 font-semibold text-white">
+          <p className="text-3xl mb-6 font-semibold text-black">
           Compare car insurance quotes from companies across Canada
           </p>
           <div className="flex justify-center space-x-4 flex-wrap md:space-x-36 items-center">
@@ -90,7 +83,7 @@ const page = () => {
         {/* Table of contents */}
         <TableOfContents/>
 
-        {/* COnnection section  */}
+        {/* Connection section  */}
         <ContentSection/>
 
         {/* Factors Section */}
